@@ -60,4 +60,4 @@ The script downloads the CSV into `./data/raw/`, writes Parquet and Delta tables
 
 ## Compiling the Report
 
-Upload `report/` (`main.tex` and `plots/`) to Overleaf, set **Menu -> Compiler** to **XeLaTeX**, and compile.
+Compile `report/main.tex` with `xelatex` (Roboto font required), or view the prebuilt `report/report.pdf`.
