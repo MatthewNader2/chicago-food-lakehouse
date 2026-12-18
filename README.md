@@ -19,10 +19,6 @@ Raw CSV files, Parquet outputs, and Delta Lake tables are excluded from this rep
 chicago-food-lakehouse/
 ├── src/
 │   └── pipeline.py      # Full PySpark & Delta Lake pipeline, benchmarks, and plot generation
-├── report/
-│   ├── main.tex         # Overleaf LaTeX source (XeLaTeX + Roboto)
-│   ├── report.pdf       # Compiled PDF report
-│   └── plots/           # Generated PNG charts
 ├── requirements.txt
 ├── .gitignore
 └── README.md
@@ -57,7 +53,3 @@ The script downloads the CSV into `./data/raw/`, writes Parquet and Delta tables
 * **Query Speedup:** Partitioned Parquet ran **6.1×–14.9× faster** than raw CSV across analytical queries.
 * **Caching:** Reusing the cached Silver DataFrame across a 3-query suite improved runtime from 3.2006 s to **0.6357 s** (5.03×).
 * **Data Quality & Idempotency:** All 320,100 rows passed validation (0 quarantined, 0 duplicates); rerunning Batch 2 via Delta `MERGE` produced 0 duplicate `inspection_id` keys.
-
-## Compiling the Report
-
-Compile `report/main.tex` with `xelatex` (Roboto font required), or view the prebuilt `report/report.pdf`.

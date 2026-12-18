@@ -22,3 +22,6 @@ report/*.synctex.gz
 
 # OS files
 .DS_Store
+
+# Private report files
+report/
