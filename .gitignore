@@ -1,0 +1,24 @@
+# Raw & generated data (excluded per assignment instructions)
+data/
+*.csv
+*.parquet
+_delta_log/
+*.zip
+
+# Python caches & virtual environments
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# LaTeX build artifacts
+report/*.aux
+report/*.log
+report/*.out
+report/*.toc
+report/*.fls
+report/*.fdb_latexmk
+report/*.synctex.gz
+
+# OS files
+.DS_Store
